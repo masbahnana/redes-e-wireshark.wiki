@@ -10,3 +10,7 @@ Estamos Falando de redes de internet, isso quer dizer que, e sobre um conjunto d
 * Protocolos não atualizados se tornam inseguros, sendo melhorados ou novos são criados;
 * Às vezes, novas tecnologias são necessárias para o desenvolvimento de novos protocolos;
 * O modo em que as camadas se comunicam permitem uma melhor solução de problemas.
+
+:onion::onion::onion: lembre-se: as redes são como cebolas e cebolas tem camadas (by: Shrek)
+
+> curiosidade: O PDU (Protocol Data Unit/Unidade de dados de protocolo) é o nome dado para a transferencia de dados entre as camadas.
