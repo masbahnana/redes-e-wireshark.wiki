@@ -35,3 +35,11 @@ Ou Portas, são elas que fornecem um ponto final de destino para a transferênci
 ## Packet:
 Ou Pacote é uma unidade de dados transferidos em uma rede. Um pacote tem um cabeçalho que fornece informações sobre e tal pacote, como a origem o e destino ou dados reais que estão sendo enviados.
 
+
+***
+### Curiosidade
+
+Já leu ou ouviu falar sobre a Radia Perlman? Também conhecida como a "Mãe da Internet" desenvolveu o protocolo de rede chamado Spanning Tree, que permitiu a criação de redes locais interconectadas (LAN's).
+
+![image](https://github.com/masbahnana/redes-e-wireshark/assets/35573203/845ebf38-e4ee-481c-a15e-0bddbb0acfb6)
+
